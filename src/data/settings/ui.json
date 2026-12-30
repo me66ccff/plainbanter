@@ -27,6 +27,8 @@
     "sharePlatforms": [
       "x",
       "facebook",
+      "weibo",
+      "telegram",
       "email",
       "poster",
       "copy"
