@@ -1,11 +1,11 @@
 {
-  "title": "Astro Themes by Whono",
-  "description": "一个极简双栏 Astro 主题的展示站",
+  "title": "芷瑜有话说",
+  "description": "一个极简双栏 Astro 主题的个人博客",
   "defaultLocale": "zh-CN",
   "footer": {
-    "startYear": 2025,
+    "startYear": 2026,
     "showCurrentYear": true,
-    "copyright": "Whono · Theme Demo · by cxro"
+    "copyright": "芷瑜的博客 · Theme BY cxro"
   },
   "adminOverview": {
     "publicVisible": true,
@@ -17,14 +17,23 @@
     "appleTouchIcon": null
   },
   "socialLinks": {
-    "github": "https://github.com/cxro/astro-whono",
-    "x": "https://twitter.com/yourname",
-    "email": "Astro@Whono.me",
+    "github": "https://github.com/me66ccff",
+    "x": null,
+    "email": null,
     "presetOrder": {
       "github": 1,
-      "x": 2,
+      "x": 4,
       "email": 3
     },
-    "custom": []
+    "custom": [
+      {
+        "id": "custom-website",
+        "label": "QQ",
+        "href": "https://wpa.qq.com/msgrd?v=3&uin=2402888127&site=qq&menu=yes",
+        "iconKey": "website",
+        "visible": true,
+        "order": 2
+      }
+    ]
   }
 }

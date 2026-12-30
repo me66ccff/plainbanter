@@ -1,37 +1,24 @@
 ---
 ---
+这个博客建立的初衷是有一个独属于自己的一小片天地，能发一些内容长点的，不适合在微信朋友圈QQ空间展示的内容，为了方便管理备份，所以没有使用其他一些现有的平台，毕竟国内这类平台，指不定哪天就关了，到时候迁移文章图片，又是个大工程，还不如一开始就折腾下，自己管理一切。<br>
+在最后，很高兴你能看到我写下的东西，希望我写的东西能给你一些帮助，哪怕只是万一，那也是我莫大的荣幸。
 
-你好，欢迎来到这里
+## 关于我
 
-这是 Whono 主题的 about 页面示例
-
-示例内容覆盖站点介绍、友链列表、常见问题与联系说明，可按实际站点替换。
-
-## 朋友们
-
-:::friend{name="Astro" url="https://astro.build/" avatar="https://cdn.nodeimage.com/i/LAW2Al4JZrPhfTs7ObHbisPLGwWuR6x5.webp"}
-用于构建高性能内容网站的前端框架
+:::faq{question="你是中国人吗？"}
+你怎么会好奇这个，不过我可以告诉你，我是个混血:spoiler[四川重庆混血]
 :::
 
-:::friend{name="Whono" url="https://github.com/cxro/astro-whono" avatar="author/avatar.webp"}
-一个极简的双栏 Astro 主题
-:::
-
-
-## 常见问题
-
-:::faq{question="如何交换友链？"}
-可以通过 GitHub Issue 联系我或者 [发送邮件](mailto:你的邮箱@example.com?subject=交换友链申请&body=站点名称：%0A链接：%0A简介：%0A头像：)，请附上站点名称、链接、简介和头像。
-
-::site-info{name="Whono" url="https://astro.whono.me/" description="一个极简的双栏 Astro 主题" avatar="https://astro.whono.me/author/avatar.webp"}
+:::faq{question="那你住哪呢？"}
+这个问题比较隐私了，不过我也可以告诉你，我的具体地址是:spoiler[可观测宇宙 / 宇宙网（纤维附近）/ 沙普利聚度（可能）/ 拉尼亚凯亚超星系团边缘 / 室女座超星系团外围 / 本星系群 / 银河系猎户臂 / 太阳系 / 地球]
 :::
 
 :::faq{question="可以转载这里的内容吗？"}
-转载请注明出处；如果某篇文章单独标注了授权方式，以那篇文章的说明为准。
+当然可以，但是转载请注明出处；如果某篇文章单独标注了授权方式，以那篇文章的说明为准哦。
 :::
 
 ## 联系
 
-如果你有问题、建议，或想订阅更新，欢迎联系。
+如果你有问题、建议，或有其他什么需求，欢迎联系我。
 
 ::contact-links

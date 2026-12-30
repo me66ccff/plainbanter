@@ -39,7 +39,7 @@
   },
   "typography": {
     "readable": "noto-sans-sc",
-    "copy": "lxgw-wenkai-lite",
+    "copy": "noto-sans-sc",
     "mono": "system-mono",
     "brand": "serif-georgia"
   }
