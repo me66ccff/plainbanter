@@ -28,8 +28,8 @@
     "custom": [
       {
         "id": "custom-website",
-        "label": "QQ",
-        "href": "https://wpa.qq.com/msgrd?v=3&uin=2402888127&site=qq&menu=yes",
+        "label": "qq",
+        "href": "https://qm.qq.com/q/HR4JpcpEQM?from=tim",
         "iconKey": "website",
         "visible": true,
         "order": 2
